@@ -16,3 +16,4 @@ C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\G
 C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Infrastructure\obj\Debug\net9.0\GlobalAssassination.Infrastructure.pdb
 C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Infrastructure\obj\Debug\net9.0\GlobalAssassination.Infrastructure.genruntimeconfig.cache
 C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Infrastructure\obj\Debug\net9.0\ref\GlobalAssassination.Infrastructure.dll
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Infrastructure\obj\Debug\net9.0\GlobalAssassination.Infrastructure.sourcelink.json

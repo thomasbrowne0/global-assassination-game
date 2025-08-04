@@ -9,3 +9,4 @@ C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\G
 C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\refint\GlobalAssassination.Core.dll
 C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\GlobalAssassination.Core.pdb
 C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\ref\GlobalAssassination.Core.dll
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\GlobalAssassination.Core.sourcelink.json

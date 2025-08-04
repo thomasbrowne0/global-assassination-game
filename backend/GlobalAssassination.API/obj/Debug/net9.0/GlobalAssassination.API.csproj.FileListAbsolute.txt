@@ -140,3 +140,4 @@ C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\G
 C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.API\obj\Debug\net9.0\GlobalAssassination.API.pdb
 C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.API\obj\Debug\net9.0\GlobalAssassination.API.genruntimeconfig.cache
 C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.API\obj\Debug\net9.0\ref\GlobalAssassination.API.dll
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.API\obj\Debug\net9.0\GlobalAssassination.API.sourcelink.json

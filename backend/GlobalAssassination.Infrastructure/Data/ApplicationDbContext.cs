@@ -45,6 +45,22 @@ public class ApplicationDbContext : DbContext
 
             entity.Property(e => e.PasswordHash)
                 .IsRequired();
+
+            // Configure navigation properties explicitly
+            entity.HasMany(e => e.AssignedTargets)
+                .WithOne(t => t.Hunter)
+                .HasForeignKey(t => t.HunterId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            entity.HasMany(e => e.TargetedBy)
+                .WithOne(t => t.Prey)
+                .HasForeignKey(t => t.PreyId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            // Configure many-to-many relationship with GameSession
+            entity.HasMany(e => e.GameSessions)
+                .WithMany(gs => gs.Players)
+                .UsingEntity(j => j.ToTable("GameSessionPlayers"));
         });
 
         // GameSession configuration
@@ -58,10 +74,6 @@ public class ApplicationDbContext : DbContext
                 
             entity.Property(e => e.Description)
                 .HasMaxLength(500);
-
-            entity.HasMany(e => e.Players)
-                .WithMany()
-                .UsingEntity(j => j.ToTable("GameSessionPlayers"));
                 
             entity.HasOne(e => e.CreatedBy)
                 .WithMany()
@@ -74,18 +86,8 @@ public class ApplicationDbContext : DbContext
         {
             entity.HasKey(e => e.Id);
 
-            entity.HasOne(e => e.Hunter)
-                .WithMany()
-                .HasForeignKey(e => e.HunterId)
-                .OnDelete(DeleteBehavior.Restrict);
-
-            entity.HasOne(e => e.Prey)
-                .WithMany()
-                .HasForeignKey(e => e.PreyId)
-                .OnDelete(DeleteBehavior.Restrict);
-
             entity.HasOne(e => e.GameSession)
-                .WithMany()
+                .WithMany(gs => gs.Targets)
                 .HasForeignKey(e => e.GameSessionId)
                 .OnDelete(DeleteBehavior.Cascade);
         });
@@ -100,6 +102,11 @@ public class ApplicationDbContext : DbContext
                 .HasForeignKey(e => e.HunterId)
                 .OnDelete(DeleteBehavior.Restrict);
 
+            entity.HasOne(e => e.Prey)
+                .WithMany()
+                .HasForeignKey(e => e.PreyId)
+                .OnDelete(DeleteBehavior.Restrict);
+
             entity.HasOne(e => e.Target)
                 .WithMany()
                 .HasForeignKey(e => e.TargetId)
@@ -109,6 +116,11 @@ public class ApplicationDbContext : DbContext
                 .WithMany(gs => gs.Captures)
                 .HasForeignKey(e => e.GameSessionId)
                 .OnDelete(DeleteBehavior.Cascade);
+
+            entity.HasOne(e => e.VerifiedBy)
+                .WithMany()
+                .HasForeignKey(e => e.VerifiedById)
+                .OnDelete(DeleteBehavior.SetNull);
 
             entity.Property(e => e.ImageUrl)
                 .IsRequired()

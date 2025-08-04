@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GlobalAssassination.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+98c2f81045a162120fcbd67eba8d4a50191962bc")]
 [assembly: System.Reflection.AssemblyProductAttribute("GlobalAssassination.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GlobalAssassination.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

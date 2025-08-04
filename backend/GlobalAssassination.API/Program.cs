@@ -15,7 +15,11 @@ builder.Services.AddControllers();
 // Configure Entity Framework
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection"),
-        x => x.UseNetTopologySuite()));
+        x => 
+        {
+            x.UseNetTopologySuite();
+            x.MigrationsAssembly("GlobalAssassination.API");
+        }));
 
 // Configure JWT Authentication
 var jwtSettings = builder.Configuration.GetSection("JWT");
