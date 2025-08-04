@@ -95,7 +95,7 @@ The Flutter app is already running in your browser. You can:
 **Database Connection Settings:**
 ```
 Host: localhost
-Port: 5432
+Port: 5433
 Database: GlobalAssassinationDB
 Username: postgres
 Password: postgres123
@@ -106,7 +106,7 @@ Password: postgres123
 2. Click "+" → "Data Source" → "PostgreSQL"
 3. Fill in the connection details:
    - **Host**: `localhost`
-   - **Port**: `5432`
+   - **Port**: `5433`
    - **Database**: `GlobalAssassinationDB`
    - **User**: `postgres`
    - **Password**: `postgres123`
@@ -116,7 +116,7 @@ Password: postgres123
 **Alternative Database Clients:**
 - **pgAdmin**: Use the same connection settings
 - **DBeaver**: Free alternative to DataGrip
-- **Command Line**: `psql -h localhost -U postgres -d GlobalAssassinationDB`
+- **Command Line**: `psql -h localhost -p 5433 -U postgres -d GlobalAssassinationDB`
 
 #### 4. **Database Tables to Explore**
 Once connected, you'll see these tables:
@@ -157,7 +157,7 @@ docker run --name global_assassination_db \
   -e POSTGRES_DB=GlobalAssassinationDB \
   -e POSTGRES_USER=postgres \
   -e POSTGRES_PASSWORD=postgres123 \
-  -p 5432:5432 -d postgis/postgis:14-3.2
+  -p 5433:5432 -d postgis/postgis:14-3.2
 ```
 
 #### Start Backend API
@@ -234,7 +234,7 @@ FROM "Users";
 **Database Connection:**
 ```
 Host: localhost
-Port: 5432
+Port: 5433
 Database: GlobalAssassinationDB
 Username: postgres
 Password: postgres123
