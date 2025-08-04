@@ -1,0 +1,82 @@
+# Flutter/Dart
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/.pub-cache/
+frontend/.pub/
+frontend/lib/generated_plugin_registrant.dart
+frontend/.flutter/
+frontend/pubspec.lock
+
+# .NET
+backend/bin/
+backend/obj/
+backend/.vs/
+backend/*.user
+backend/*.suo
+backend/*.cache
+backend/.vscode/
+backend/.idea/
+
+# Database
+*.db
+*.sqlite
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules (if any)
+node_modules/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build artifacts
+dist/
+out/
+
+# Coverage reports
+coverage/
+
+# Package files
+*.nupkg
+*.snupkg
+
+# Azure Storage Emulator
+__blobstorage__
+__queuestorage__
+__azurite_db*__.json
+
+# Local database
+*.mdf
+*.ldf
+
+# Entity Framework Migrations (if auto-generated)
+backend/**/Migrations/
+
+# Secrets
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json

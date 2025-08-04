@@ -1,0 +1,11 @@
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\bin\Debug\net9.0\GlobalAssassination.Core.deps.json
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\bin\Debug\net9.0\GlobalAssassination.Core.dll
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\bin\Debug\net9.0\GlobalAssassination.Core.pdb
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\GlobalAssassination.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\GlobalAssassination.Core.AssemblyInfoInputs.cache
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\GlobalAssassination.Core.AssemblyInfo.cs
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\GlobalAssassination.Core.csproj.CoreCompileInputs.cache
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\GlobalAssassination.Core.dll
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\refint\GlobalAssassination.Core.dll
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\GlobalAssassination.Core.pdb
+C:\Users\BarniLaptop\Desktop\GlobalAssasination\GlobalAssassinationApp\backend\GlobalAssassination.Core\obj\Debug\net9.0\ref\GlobalAssassination.Core.dll

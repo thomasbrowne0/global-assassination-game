@@ -1,0 +1,57 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgis/postgis:14-3.2
+    container_name: global_assassination_db
+    environment:
+      POSTGRES_DB: GlobalAssassinationDB
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres123
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-scripts:/docker-entrypoint-initdb.d
+    networks:
+      - global_assassination_network
+
+  redis:
+    image: redis:7-alpine
+    container_name: global_assassination_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - global_assassination_network
+
+  api:
+    build:
+      context: ../backend
+      dockerfile: GlobalAssassination.API/Dockerfile
+    container_name: global_assassination_api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Host=postgres;Database=GlobalAssassinationDB;Username=postgres;Password=postgres123
+      - ConnectionStrings__Redis=redis:6379
+      - JWT__SecretKey=YourSuperSecretKeyThatIsAtLeast32CharactersLong
+      - JWT__Issuer=GlobalAssassination
+      - JWT__Audience=GlobalAssassinationApp
+      - Azure__BlobStorage__ConnectionString=DefaultEndpointsProtocol=https;AccountName=your_account;AccountKey=your_key;EndpointSuffix=core.windows.net
+    ports:
+      - "5000:80"
+    depends_on:
+      - postgres
+      - redis
+    networks:
+      - global_assassination_network
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  global_assassination_network:
+    driver: bridge
